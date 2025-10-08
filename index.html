@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Control de LED - T-SIM7000G</title>
+  <style>
+    body { text-align: center; font-family: Arial; background: #1e1e2f; color: #fff; }
+    button { padding: 10px 20px; font-size: 18px; margin: 10px; border: none; border-radius: 8px; }
+    .on { background-color: #4CAF50; color: white; }
+    .off { background-color: #f44336; color: white; }
+  </style>
+</head>
+<body>
+  <h1>Control del LED desde la Web</h1>
+  <form action="" method="get">
+    <button class="on" name="estado" value="ON">Encender LED</button>
+    <button class="off" name="estado" value="OFF">Apagar LED</button>
+  </form>
+
+  <pre id="led_estado">
+    <!-- Aquí aparecerá ON u OFF -->
+    OFF
+  </pre>
+</body>
+</html>
